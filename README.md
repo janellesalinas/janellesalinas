@@ -34,12 +34,3 @@ I am still at the beginning of my journey, and I think that's something worth em
 
 I'm not here to have everything figured out. I'm here to keep figuring things out.
 
----
-
-<p align="center">
-  <em>You've reached the end of my little corner of GitHub</em>
-</p>
-
-<p align="center">
-  <sub>Still a work in progress. Aren't we all?</sub>
-</p>
